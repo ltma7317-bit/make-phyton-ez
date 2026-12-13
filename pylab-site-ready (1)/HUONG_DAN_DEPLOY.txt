@@ -1,0 +1,32 @@
+HUONG DAN DUA PYLAB LEN INTERNET (KHONG CAN CAI VS CODE)
+
+1. Giai nen file pylab-site-ready.zip tren may tinh.
+2. Mo https://github.com va dang nhap (hoac tao tai khoan).
+3. Bam New repository.
+4. Dat ten repository, vi du: pylab-site.
+5. Chon Private neu muon giu ma nguon rieng tu, sau do bam Create repository.
+6. Trong repository moi, chon Add file -> Upload files.
+7. Keo tat ca cac file trong thu muc da giai nen vao trang upload:
+   - index.html
+   - vercel.json
+   - .gitignore
+   - README.md
+   - HUONG_DAN_DEPLOY.txt
+8. Bam Commit changes.
+
+9. Mo https://vercel.com va dang nhap bang tai khoan GitHub.
+10. Chon Add New -> Project.
+11. Chon repository pylab-site vua tao, bam Import.
+12. Trong phan Build and Output Settings:
+    - Framework Preset: Other
+    - Build Command: de trong
+    - Output Directory: de trong
+13. Bam Deploy va cho den khi hoan tat.
+14. Vercel se cap mot dia chi website. Bam vao dia chi do de mo tren Chrome.
+
+LUU Y:
+- Khong can npm install va khong can npm run dev.
+- Website la trang tinh, file index.html nam ngay o thu muc goc.
+- Python duoc chay bang Skulpt nhung san trong trang.
+- Du lieu tien do hoc duoc luu trong localStorage cua tung trinh duyet.
+- Neu Vercel hien loi, chup man hinh loi gui lai de kiem tra.
